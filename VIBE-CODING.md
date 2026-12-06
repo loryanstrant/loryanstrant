@@ -14,9 +14,9 @@ Month by month: 1 in May, 42 in June, 213 in July, 274 in August, and 123 in the
 ```mermaid
 xychart-beta
     title "AI coding sessions per month (2026)"
-    x-axis ["May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov"]
-    y-axis "Sessions" 0 --> 650
-    bar [1, 42, 213, 274, 604, 372, 637]
+    x-axis ["May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+    y-axis "Sessions" 0 --> 700
+    bar [1, 42, 213, 274, 604, 372, 672, 254]
 ```
 <!-- sessions-chart:end -->
 
