@@ -16,7 +16,7 @@ xychart-beta
     title "AI coding sessions per month (2026)"
     x-axis ["May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
     y-axis "Sessions" 0 --> 700
-    bar [1, 42, 213, 274, 604, 372, 672, 254]
+    bar [1, 42, 213, 274, 604, 372, 672, 482]
 ```
 <!-- sessions-chart:end -->
 
